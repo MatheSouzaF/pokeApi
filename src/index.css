@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{
+    background: #5C6F68;
+  font-family: "Instrument Sans", sans-serif;
+
+}
